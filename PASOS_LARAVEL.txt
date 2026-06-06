@@ -1,0 +1,26 @@
+CORRER EN TERMINAL CMD
+Entra a la carpeta de tus proyectos:
+
+cd C:\Proyectos
+
+2. Entra a la carpeta específica de tu proyecto Laravel:
+
+cd mi-proyecto
+
+3. Abre el proyecto directamente en Visual Studio Code:
+
+code .
+
+4. EN TERMINAL CODE DEL RPOYECTO
+
+php artisan serve 
+
+DEBE SALIR ASI:INFO  Server running on [http://127.0.0.1:8000]. 
+
+5. CUANDO CORRA ABRIR EL SERVIDORABRIR EN NAVEGADOR:
+
+http://127.0.0.1:8000/
+
+
+
+
